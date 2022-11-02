@@ -3,7 +3,8 @@
 [Intro here]
 
 ## Project Lists
-   #### Recomendation System  in Java/Phyton/R
+
+   #### [Recomendation System  in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Duke-SoftEng-in-Java-Specialization)
         
  
      
