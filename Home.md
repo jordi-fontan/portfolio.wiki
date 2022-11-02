@@ -2,7 +2,9 @@
 
 [Intro here]
 
-## Project Lists
+## Project List
+
+   #### [Cryto in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Duke-SoftEng-in-Java-Specialization)
 
    #### [Recomendation System  in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Duke-SoftEng-in-Java-Specialization)
         
