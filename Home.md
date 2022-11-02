@@ -4,7 +4,9 @@
 
 ## Project List
 
-   #### [Cryto in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Duke-SoftEng-in-Java-Specialization)
+   #### [Cryto in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Crytography)
+
+   #### [EarthQuakes](https://github.com/jordi-fontan/portfolio/wiki/EarthQuakes)
 
    #### [Recomendation System  in Java/Phyton/R](https://github.com/jordi-fontan/portfolio/wiki/Duke-SoftEng-in-Java-Specialization)
         
